@@ -13,6 +13,10 @@ Add `https://github.com/uplink-code/uplink-ios-public.git` to your Swift package
 
 Use `Uplink-Dynamic` only when your integration requires dynamic frameworks.
 
+## Run the example
+
+Open [Connect.xcodeproj](example/Connect.xcodeproj) in Xcode. Choose `Connect` for static linking or `Connect-Dynamic` for dynamic linking. Both schemes use the Swift package at the root of this checkout. The Connect example requires iOS 17.6 or later.
+
 ## Using release binaries in your own Swift package
 
 Releases published with ZIP support include a `.xcframework.zip` for each static and dynamic framework, plus `checksums.txt` containing the SHA-256 checksum of each ZIP. Existing `.tar.gz` assets remain available.

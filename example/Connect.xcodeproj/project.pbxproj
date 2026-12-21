@@ -8,12 +8,27 @@
 
 /* Begin PBXBuildFile section */
 		BFC9CE322FB27DA000E9CF79 /* UplinkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFC9CE1E2FB27DA000E9CF79 /* UplinkManager.swift */; };
+		A0B1B623FCB747B5934CDBB4 /* UplinkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFC9CE1E2FB27DA000E9CF79 /* UplinkManager.swift */; };
 		BFC9CE632FB280A800E9CF79 /* UplinkInterface.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFC9CE622FB280A500E9CF79 /* UplinkInterface.swift */; };
+		EEDDE977FE2C4344B76531A4 /* UplinkInterface.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFC9CE622FB280A500E9CF79 /* UplinkInterface.swift */; };
 		BFE41D1D3037928500E81024 /* Uplink in Frameworks */ = {isa = PBXBuildFile; productRef = BFE41D1C3037928500E81024 /* Uplink */; };
+		C4B5BD1843214D1481D5F6F7 /* Uplink-Dynamic in Frameworks */ = {isa = PBXBuildFile; productRef = 55297A42D6F040D0AE6E6979 /* Uplink-Dynamic */; };
+		1FCE168D4DCD4A139A81CCCD /* LaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7592F79DA2494B03BDA33A56 /* LaunchTests.swift */; };
+		C7753AFA092E48E6B67A97C4 /* LaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7592F79DA2494B03BDA33A56 /* LaunchTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
 		BF2C6CC62E9EDD8200958888 /* Embed App Clips */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/AppClips";
+			dstSubfolderSpec = 16;
+			files = (
+			);
+			name = "Embed App Clips";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3C834415DCAE43FAA245802A /* Embed App Clips */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
 			dstPath = "$(CONTENTS_FOLDER_PATH)/AppClips";
@@ -33,12 +48,26 @@
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		7366A63051A54723A1D8016D /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		BF7D8D522E9EDCCE0074CB3C /* ConnectApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ConnectApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2BA04E4365B94F8E8E11971F /* Connect-Dynamic.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Connect-Dynamic.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		BFC9CE1E2FB27DA000E9CF79 /* UplinkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UplinkManager.swift; sourceTree = "<group>"; };
 		BFC9CE622FB280A500E9CF79 /* UplinkInterface.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UplinkInterface.swift; sourceTree = "<group>"; };
+		7592F79DA2494B03BDA33A56 /* LaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchTests.swift; sourceTree = "<group>"; };
+		BC0FFD1A31D847FF9971EBE1 /* ConnectAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ConnectAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		0405E96CF066415AA224A41A /* ConnectDynamicUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ConnectDynamicUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -49,12 +78,26 @@
 			);
 			target = BF7D8D512E9EDCCE0074CB3C /* ConnectApp */;
 		};
+		FE70B59C79964CED9107D20E /* Exceptions for "Connect" folder in "Connect-Dynamic" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 08707494BAF74A1980F4CF72 /* Connect-Dynamic */;
+		};
 		BFE41D183037924300E81024 /* Exceptions for "Shared" folder in "ConnectApp" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Assets/Version.xcconfig,
 			);
 			target = BF7D8D512E9EDCCE0074CB3C /* ConnectApp */;
+		};
+		DA503FD699174247B01C2561 /* Exceptions for "Shared" folder in "Connect-Dynamic" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Assets/Version.xcconfig,
+			);
+			target = 08707494BAF74A1980F4CF72 /* Connect-Dynamic */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
@@ -63,6 +106,7 @@
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				BFE41D183037924300E81024 /* Exceptions for "Shared" folder in "ConnectApp" target */,
+				DA503FD699174247B01C2561 /* Exceptions for "Shared" folder in "Connect-Dynamic" target */,
 			);
 			path = Shared;
 			sourceTree = "<group>";
@@ -71,6 +115,7 @@
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				BF2C6CF42E9F08B300958888 /* Exceptions for "Connect" folder in "ConnectApp" target */,
+				FE70B59C79964CED9107D20E /* Exceptions for "Connect" folder in "Connect-Dynamic" target */,
 			);
 			path = Connect;
 			sourceTree = "<group>";
@@ -86,12 +131,21 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		9CC1D110DA0F47A8AB76EE47 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C4B5BD1843214D1481D5F6F7 /* Uplink-Dynamic in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		BF7D8D492E9EDCCE0074CB3C = {
 			isa = PBXGroup;
 			children = (
+				7592F79DA2494B03BDA33A56 /* LaunchTests.swift */,
 				BFC9CE1E2FB27DA000E9CF79 /* UplinkManager.swift */,
 				BFC9CE622FB280A500E9CF79 /* UplinkInterface.swift */,
 				BF2C6C982E9EDD5700958888 /* Shared */,
@@ -104,7 +158,10 @@
 		BF7D8D532E9EDCCE0074CB3C /* Products */ = {
 			isa = PBXGroup;
 			children = (
+				0405E96CF066415AA224A41A /* ConnectDynamicUITests.xctest */,
+				BC0FFD1A31D847FF9971EBE1 /* ConnectAppUITests.xctest */,
 				BF7D8D522E9EDCCE0074CB3C /* ConnectApp.app */,
+				2BA04E4365B94F8E8E11971F /* Connect-Dynamic.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -146,6 +203,65 @@
 			productReference = BF7D8D522E9EDCCE0074CB3C /* ConnectApp.app */;
 			productType = "com.apple.product-type.application";
 		};
+		08707494BAF74A1980F4CF72 /* Connect-Dynamic */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2D70781AE61040A792ABB4DB /* Build configuration list for PBXNativeTarget "Connect-Dynamic" */;
+			buildPhases = (
+				6D25E7EBF8C6449A87ED8DB3 /* Sources */,
+				B4684F7DBFCE4D6C921C6CA9 /* Format */,
+				9CC1D110DA0F47A8AB76EE47 /* Frameworks */,
+				8A40A41939F44F81977A5DA7 /* Resources */,
+				3C834415DCAE43FAA245802A /* Embed App Clips */,
+				7366A63051A54723A1D8016D /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				BF2C6C982E9EDD5700958888 /* Shared */,
+				BF7D8D542E9EDCCE0074CB3C /* Connect */,
+			);
+			name = "Connect-Dynamic";
+			packageProductDependencies = (
+				55297A42D6F040D0AE6E6979 /* Uplink-Dynamic */,
+			);
+			productName = "Connect-Dynamic";
+			productReference = 2BA04E4365B94F8E8E11971F /* Connect-Dynamic.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6106E5F1C6264D54AD8244E9 /* ConnectAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A51DD1948114061BD2C8EF0 /* Build configuration list for PBXNativeTarget "ConnectAppUITests" */;
+			buildPhases = (
+				339E088FCEA247A9AEBE81A9 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1DF5F10DF1E64BD791B16BD1 /* PBXTargetDependency */,
+			);
+			name = ConnectAppUITests;
+			productName = ConnectAppUITests;
+			productReference = BC0FFD1A31D847FF9971EBE1 /* ConnectAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		6165E996E9BF40BBBDAC1228 /* ConnectDynamicUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 83F9F29EDE264761B1A80FE7 /* Build configuration list for PBXNativeTarget "ConnectDynamicUITests" */;
+			buildPhases = (
+				AA5720ED21964A23B634A867 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CF94DB30FB194CE9862DF441 /* PBXTargetDependency */,
+			);
+			name = ConnectDynamicUITests;
+			productName = ConnectDynamicUITests;
+			productReference = 0405E96CF066415AA224A41A /* ConnectDynamicUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -157,6 +273,9 @@
 				LastUpgradeCheck = 2660;
 				TargetAttributes = {
 					BF7D8D512E9EDCCE0074CB3C = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+				08707494BAF74A1980F4CF72 = {
 						CreatedOnToolsVersion = 26.0.1;
 					};
 				};
@@ -171,7 +290,7 @@
 			mainGroup = BF7D8D492E9EDCCE0074CB3C;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				BFE41CC23037905400E81024 /* XCLocalSwiftPackageReference "../../uplink" */,
+				BFE41CC23037905400E81024 /* XCLocalSwiftPackageReference ".." */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = BF7D8D532E9EDCCE0074CB3C /* Products */;
@@ -179,12 +298,22 @@
 			projectRoot = "";
 			targets = (
 				BF7D8D512E9EDCCE0074CB3C /* ConnectApp */,
+				08707494BAF74A1980F4CF72 /* Connect-Dynamic */,
+				6106E5F1C6264D54AD8244E9 /* ConnectAppUITests */,
+				6165E996E9BF40BBBDAC1228 /* ConnectDynamicUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		BF7D8D502E9EDCCE0074CB3C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8A40A41939F44F81977A5DA7 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -213,6 +342,25 @@
 			shellPath = /bin/sh;
 			shellScript = "set -euo pipefail\n\nSWIFT_FORMAT=\"$(xcrun --find swift-format)\"\nCONFIG=\"$SRCROOT/.swift-format\"\n\n# Auto-fix formatting\n\"$SWIFT_FORMAT\" format \\\n  --in-place \\\n  --recursive \\\n  --parallel \\\n  --configuration \"$CONFIG\" \\\n  \"$SRCROOT\"\n\n# Then lint and fail build on warnings\n\"$SWIFT_FORMAT\" lint \\\n  --strict \\\n  --recursive \\\n  --parallel \\\n  --configuration \"$CONFIG\" \\\n  \"$SRCROOT\"\n";
 		};
+		B4684F7DBFCE4D6C921C6CA9 /* Format */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = Format;
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -euo pipefail\n\nSWIFT_FORMAT=\"$(xcrun --find swift-format)\"\nCONFIG=\"$SRCROOT/.swift-format\"\n\n# Auto-fix formatting\n\"$SWIFT_FORMAT\" format \\\n  --in-place \\\n  --recursive \\\n  --parallel \\\n  --configuration \"$CONFIG\" \\\n  \"$SRCROOT\"\n\n# Then lint and fail build on warnings\n\"$SWIFT_FORMAT\" lint \\\n  --strict \\\n  --recursive \\\n  --parallel \\\n  --configuration \"$CONFIG\" \\\n  \"$SRCROOT\"\n";
+		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -222,6 +370,31 @@
 			files = (
 				BFC9CE322FB27DA000E9CF79 /* UplinkManager.swift in Sources */,
 				BFC9CE632FB280A800E9CF79 /* UplinkInterface.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6D25E7EBF8C6449A87ED8DB3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A0B1B623FCB747B5934CDBB4 /* UplinkManager.swift in Sources */,
+				EEDDE977FE2C4344B76531A4 /* UplinkInterface.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		339E088FCEA247A9AEBE81A9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1FCE168D4DCD4A139A81CCCD /* LaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA5720ED21964A23B634A867 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C7753AFA092E48E6B67A97C4 /* LaunchTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -393,6 +566,42 @@
 			};
 			name = Debug;
 		};
+		A68C24B6B0A44CC5BE8195F6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Connect/ConnectApp.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = V487U9G264;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Connect/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Connect Dynamic";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = build.uplink.connect.dynamic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
 		BF7D8D752E9EDCCF0074CB3C /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -429,6 +638,86 @@
 			};
 			name = Release;
 		};
+		F10BFCEBCC1D4F3BAB334F1A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Connect/ConnectApp.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = V487U9G264;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Connect/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Connect Dynamic";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = build.uplink.connect.dynamic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		2AB05093FF994C0CA740D768 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "build.uplink.connect.ConnectAppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "ConnectApp";
+			};
+			name = Debug;
+		};
+		58F84F45B5324DEE844C03F2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "build.uplink.connect.ConnectAppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "ConnectApp";
+			};
+			name = Release;
+		};
+		3D9C5792DF3D4CD9ADA8E318 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "build.uplink.connect.ConnectDynamicUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "Connect-Dynamic";
+			};
+			name = Debug;
+		};
+		924597595C9847EF98C9812B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "build.uplink.connect.ConnectDynamicUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = "Connect-Dynamic";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -450,22 +739,84 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		2D70781AE61040A792ABB4DB /* Build configuration list for PBXNativeTarget "Connect-Dynamic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A68C24B6B0A44CC5BE8195F6 /* Debug */,
+				F10BFCEBCC1D4F3BAB334F1A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1A51DD1948114061BD2C8EF0 /* Build configuration list for PBXNativeTarget "ConnectAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2AB05093FF994C0CA740D768 /* Debug */,
+				58F84F45B5324DEE844C03F2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83F9F29EDE264761B1A80FE7 /* Build configuration list for PBXNativeTarget "ConnectDynamicUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D9C5792DF3D4CD9ADA8E318 /* Debug */,
+				924597595C9847EF98C9812B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		BFE41CC23037905400E81024 /* XCLocalSwiftPackageReference "../../uplink" */ = {
+		BFE41CC23037905400E81024 /* XCLocalSwiftPackageReference ".." */ = {
 			isa = XCLocalSwiftPackageReference;
-			relativePath = ../../uplink;
+			relativePath = ..;
 		};
 /* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
 		BFE41D1C3037928500E81024 /* Uplink */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = BFE41CC23037905400E81024 /* XCLocalSwiftPackageReference "../../uplink" */;
+			package = BFE41CC23037905400E81024 /* XCLocalSwiftPackageReference ".." */;
 			productName = Uplink;
 		};
+		55297A42D6F040D0AE6E6979 /* Uplink-Dynamic */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BFE41CC23037905400E81024 /* XCLocalSwiftPackageReference ".." */;
+			productName = "Uplink-Dynamic";
+		};
 /* End XCSwiftPackageProductDependency section */
+
+/* Begin PBXContainerItemProxy section */
+		39019514242B4DF7BBEA259E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BF7D8D4A2E9EDCCE0074CB3C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BF7D8D512E9EDCCE0074CB3C;
+			remoteInfo = "ConnectApp";
+		};
+		49824D0A7D244DA09F223D68 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BF7D8D4A2E9EDCCE0074CB3C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 08707494BAF74A1980F4CF72;
+			remoteInfo = "Connect-Dynamic";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXTargetDependency section */
+		1DF5F10DF1E64BD791B16BD1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BF7D8D512E9EDCCE0074CB3C /* ConnectApp */;
+			targetProxy = 39019514242B4DF7BBEA259E /* PBXContainerItemProxy */;
+		};
+		CF94DB30FB194CE9862DF441 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 08707494BAF74A1980F4CF72 /* Connect-Dynamic */;
+			targetProxy = 49824D0A7D244DA09F223D68 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 	};
 	rootObject = BF7D8D4A2E9EDCCE0074CB3C /* Project object */;
 }

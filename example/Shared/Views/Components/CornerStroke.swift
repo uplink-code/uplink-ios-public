@@ -11,7 +11,7 @@ struct CornerStroke: Shape {
     let cornerRadius: CGFloat
     let cornerLength: CGFloat
 
-    func path(in rect: CGRect) -> Path {
+    nonisolated func path(in rect: CGRect) -> Path {
         var path = Path()
 
         // Top-left corner
